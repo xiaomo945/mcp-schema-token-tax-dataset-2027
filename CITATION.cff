@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you cite this MCP schema token benchmark in articles, newsletters, or research, please link the canonical study page."
+title: "The Hidden MCP Schema Token Tax & Prompt Cache Invalidation Benchmark Dataset (2027)"
+version: "2026.12.26"
+date-released: "2026-12-26"
+url: "https://tryouraitools.com/research/mcp-schema-token-tax-benchmark-2027/"
+repository-code: "https://github.com/xiaomo945/mcp-schema-token-tax-dataset-2027"
+license: "MIT"
+authors:
+  - name: "TryOurAITools Research Desk"

@@ -1,0 +1,27 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "The Hidden MCP Schema Token Tax Benchmark Dataset (2027)",
+  "description": "Empirical static tarball inspection of 32 live open-source npm MCP server packages measuring per-turn tools/list JSON schema token overhead, oversized descriptions, bloated enum arrays, runtime template interpolation, and dynamic tools/list_changed prompt cache invalidation.",
+  "url": "https://tryouraitools.com/research/mcp-schema-token-tax-benchmark-2027/",
+  "sameAs": "https://github.com/xiaomo945/mcp-schema-token-tax-dataset-2027",
+  "license": "https://opensource.org/licenses/MIT",
+  "datePublished": "2026-12-26",
+  "creator": {
+    "@type": "Organization",
+    "name": "TryOurAITools.com",
+    "url": "https://tryouraitools.com/"
+  },
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "contentUrl": "https://raw.githubusercontent.com/xiaomo945/mcp-schema-token-tax-dataset-2027/main/data/reportB_mcp_schema_token_tax_sanitized.csv"
+    },
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "application/json",
+      "contentUrl": "https://raw.githubusercontent.com/xiaomo945/mcp-schema-token-tax-dataset-2027/main/data/reportB_mcp_schema_token_tax_raw.json"
+    }
+  ]
+}
