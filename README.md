@@ -1,6 +1,7 @@
 # The Hidden MCP Schema Token Tax & Prompt Cache Invalidation Dataset (2027)
 
 > **Canonical Research Report**: [The Hidden MCP Schema Token Tax Benchmark 2027 (tryouraitools.com)](https://tryouraitools.com/research/mcp-schema-token-tax-benchmark-2027/)
+> **Interactive 32-Server MCP Token Calculator (Free, Zero Upload)**: [https://tryouraitools.com/tools/mcp-token-calculator/](https://tryouraitools.com/tools/mcp-token-calculator/)
 > **Full Compliance & Developer Research Hub**: [https://tryouraitools.com/research/](https://tryouraitools.com/research/)
 > **Free Open VSX IDE Linter**: [MCP Token Cost & Schema Linter](https://open-vsx.org/extension/flyinghippo/mcp-token-cost-schema-linter)
 > **Companion Open VSX Security Guard**: [AI SlopSquat & MCP Config Guard](https://open-vsx.org/extension/flyinghippo/ai-slopsquat-mcp-guard)
