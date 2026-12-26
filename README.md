@@ -31,3 +31,4 @@ Source: [TryOurAITools.com Hidden MCP Schema Token Tax Benchmark 2027](https://t
 
 - **Study #20 (Top 120 npm MCP Supply-Chain Empirical Audit · 1.3B Monthly DLs)**: [Open Audit Findings Gist](https://gist.github.com/xiaomo945/3a26930b3197b8c845a1c3d294c1f703) · [Zero-Upload MCP Token & Security Calculator](https://tryouraitools.com/tools/mcp-token-calculator/)
 - **Live Study #20 Canonical Report (Top 120 npm MCP Supply-Chain Provenance Audit)**: [Read Full Canonical Report](https://tryouraitools.com/research/mcp-npm-supply-chain-provenance-audit-2027/)
+- **Study #22 (2027 Python PyPI MCP PEP 740 Attestation & Supply-Chain Audit)**: [View Open Findings Gist](https://gist.github.com/xiaomo945/1e2347fa789818e5efc6ee95f3f5761c) · [Companion npm MCP Study #20](https://tryouraitools.com/research/mcp-npm-supply-chain-provenance-audit-2027/)
